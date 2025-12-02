@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">SimpleMusicPlayer</string>
+    <string name="init_player">初始化播放器</string>
+    <string name="release_player">释放播放器</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="stop">停止播放</string>
+    <string name="next">下一曲</string>
+    <string name="previous">上一曲</string>
+    <string name="current_track">当前播放：%1$s</string>
+    <string name="waiting_focus">等待音频焦点…</string>
+    <string name="focus_denied">未获得音频焦点，无法播放</string>
+    <string name="player_not_initialized">请先初始化播放器</string>
 </resources>
